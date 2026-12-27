@@ -1,0 +1,7 @@
+<Project>
+    <ItemGroup>
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
+        <Using Include="WheelWizard.Localization.TranslationFunctions" Static="true" />
+        <EmbeddedResource Include="$(MSBuildThisFileDirectory)Resources\Languages\*.yml" LogicalName="Wizard.UI.Resources.Languages.%(Filename)%(Extension)" />
+    </ItemGroup>
+</Project>

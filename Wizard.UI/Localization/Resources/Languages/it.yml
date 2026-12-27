@@ -1,0 +1,147 @@
+---
+it:
+  action:
+    apply: Applica
+    back: Ritorna
+    browse: Cerca
+    cancel: Annulla
+    delete: Cancella
+    duplicate: Duplica
+    edit: Modifica
+    export: Esporta
+    favorite: Favorito
+    import: Importa
+    install: Installa
+    'no': 'No'
+    ok: Ok
+    open_folder: Apri la cartella
+    play: Gioca
+    randomize: Casuale
+    save: Salva
+    unfavorite: Rimuovi dai Favoriti
+    update: Aggiorna
+    'yes': Sì
+  attribute:
+    mii:
+      beard_type: Tipo di barba
+      creator_name: Nome dell'autore
+      default_name: Nuovo Mii
+      eyebrow_type: Tipo di ciglia
+      facial_feature: Caratteristiche facciali
+      fav_color: Colore preferito
+      gender: Genere
+      gender_female: Femmina
+      gender_male: Maschio
+      glasses_color: Colore degli occhiali
+      glasses_type: Tipo di occhiali
+      hair_color: Colore dei capelli
+      hair_type: Tipo di capelli
+      head_shape: Forma del viso
+      height: Altezza
+      horizontal_position: Posizione orizzontale (Sinistra/Destra)
+      irish_color: Colore degli occhi
+      mirror_hair: Capelli riflessi
+      mouth_type: Tipo di bocca
+      mustache_size: Grandezza dei baffi
+      mustache_type: Tipo di baffi
+      mustache_vertical_position: Posizione verticale dei baffi (Su/Giù)
+      name: Nome del Mii
+      nose_type: Tipo di naso
+      rotation: Rotazione (Ruota a Sinistra/Destra)
+      size: Dimensione
+      skin_color: Colore della pelle
+      space_between: Spaziatura nel mezzo
+      vertical_position: Posizione verticale (Su/Giù)
+      width: Larghezza
+    mii_section:
+      eyebrows: Ciglia
+      eyes: Occhi
+      face: Faccia
+      facial_hair: Peli facciali
+      general: Generale
+      glasses: Occhiali
+      hair: Capelli
+      lips: Labbra
+      mole: Neo
+      nose: Naso
+  empty_content:
+    no_miis: Non possiamo leggere i dati dei Mii dal tuo sistema. Assicurati che hai
+      avviato il gioco almeno una volta
+    no_miis_title: Ancora nessun Mii!
+  helper_note:
+    creator_name_less11: Il nome dell'autore deve essere lungo al massimo 10 caratteri.
+    name_must_between: I nomi devono essere lunghi tra i 3 e i 10 caratteri.
+  helper_text:
+    optional: Opzionale
+  message_error:
+    failed_create_mii_db:
+      title: Creazione del catalogo dei Mii fallita
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: Uno o più dei Mii selezionati è favorito. I Mii possono solo essere eliminati
+        se non sono favoriti per evitare cancellazioni involontarie.
+      title: Impossibile eliminare dei Mii favoriti.
+  page_title:
+    my_miis: I miei Mii
+  placeholder:
+    enter_mii_name: Inserisci il nome del Mii...
+  popup_title:
+    mii_editor: Creatore Mii
+    mii_selector: Selettore Mi
+  question:
+    sure_delete:
+      extra: L'eliminazione è permanente e non può essere recuperata.
+      title: Sei sicuro di voler cancellare %{name}?
+      title_miis: Sei sicuro di voler cancellare %{amount} Mii?
+  snackbar_error:
+    mii_failure_create: Creazione del Mii '%{error}' fallita
+    mii_failure_deserialize: Deserializzazione del Mii '%{error}' fallita
+    mii_failure_duplicate: Duplicazione del Mii '%{error}' fallita
+    mii_failure_get: Ottenimento del Mii '%{error}' fallito
+    mii_failure_save: Salvataggio del Mii '%{error}' fallito
+    mii_failure_serialize: Serializzazione del Mii '%{error}' fallita
+    mii_failure_update: Aggiornamento del Mii '%{error}' fallito
+  snackbar_success:
+    created_duplicate: Creato il duplicato di '%{name}'
+    created_duplicates_miis: Creati %{amount} Mii duplicati
+    deleted: "%{name}' cancellato"
+    deleted_miis: Cancellati %{amount} Mii
+    mii_added: Un Mii è stato aggiunto ai tuoi favoriti
+    saved_mii: Salvato il Mii '%{name}' nel file '%{fileName}'
+  snackbar_warning:
+    cant_save_mii: Impossibile salvare il Mii
+    no_mii_delete: Sembrano non esserci Mii da eliminare
+    no_mii_export: Sembrano non esserci Mii da esportare
+  state:
+    loading: Caricando...
+  time:
+    days:
+      one: 1 giorno
+      other: "%{count} giorni"
+    hours:
+      one: 1 ora
+      other: "%{count} ore"
+    minutes:
+      one: 1 minuto
+      other: "%{count} minuti"
+    seconds:
+      one: 1 secondo
+      other: "%{count} secondi"
+  value:
+    language:
+      arabic: Arabo
+      chinese: Cinese
+      czech: Ceco
+      dutch: Olandese
+      english: Inglese
+      finnish: Finlandese
+      france: Francese
+      german: Tedesco
+      italian: Italiano
+      japanese: Giapponese
+      korean: Coreano
+      norwegian: Norvegese
+      portuguese: Portoghese
+      russian: Russo
+      spanish: Spagnolo
+      turkish: Turco

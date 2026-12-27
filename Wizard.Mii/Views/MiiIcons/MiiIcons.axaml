@@ -1,0 +1,13 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiHair.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiEye.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiNose.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiEyebrow.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiGlasses.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiMouth.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiFace.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiMustache.axaml" />
+        <ResourceInclude Source="avares://Wizard.Mii/Views/MiiIcons/MiiGoatee.axaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

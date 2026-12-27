@@ -1,0 +1,143 @@
+---
+pl:
+  action:
+    apply: Zastosuj
+    back: Wróć
+    browse: Przeglądaj
+    cancel: Anuluj
+    delete: Usuń
+    duplicate: Duplikuj
+    edit: Edytuj
+    export: Eksportuj
+    favorite: Ulubione
+    import: Importuj
+    install: Instaluj
+    'no': Nie
+    ok: Okej
+    open_folder: Otwórz Folder
+    play: Graj
+    randomize: Losuj
+    save: Zapisz
+    unfavorite: Odulub
+    update: Aktualizuj
+    'yes': Tak
+  attribute:
+    mii:
+      beard_type: Rodzaj Brody
+      creator_name: Imię Twórcy
+      default_name: Nowy Mii
+      eyebrow_type: Rodzaj Brwi
+      fav_color: Ulubiony Kolor
+      gender: Płeć
+      gender_female: Kobieta
+      gender_male: Mężczyzna
+      glasses_color: Kolor Okularów
+      glasses_type: Rodzaj Okularów
+      hair_color: Kolor Włosów
+      hair_type: Rodzaj Włosów
+      head_shape: Kształt Głowy
+      height: Wysokość
+      horizontal_position: Pozioma Pozycja (Lewo/Prawo)
+      irish_color: Kolor Oczu
+      mirror_hair: Odwrócone Włosy
+      mouth_type: Rodzaj Ust
+      mustache_size: Rozmiar Wąsa
+      mustache_type: Rodzaj Wąsa
+      mustache_vertical_position: Pionowa Pozycja Wąsa (Góra/Dół)
+      name: Imię Mii
+      nose_type: Rodzaj Nosa
+      rotation: Obrót (Obróć Lewo/Prawo)
+      size: Rozmiar
+      skin_color: Kolor Skóry
+      space_between: Miejsce Pomiędzy
+      vertical_position: Pionowa Pozycja (Góra/Dół)
+      width: Szerokość
+    mii_section:
+      eyebrows: Brwi
+      eyes: Oczy
+      face: Twarz
+      facial_hair: Zarost
+      general: Ogólne
+      glasses: Okulary
+      hair: Włosy
+      lips: Usta
+      mole: Pieprzyk
+      nose: Nos
+  empty_content:
+    no_miis: Nie możemy odczytać danych Mii z twojego systemu. Upewnij sie, że uruchomiłeś
+      gre przynajmniej raz
+    no_miis_title: Brak Mii!
+  helper_note:
+    creator_name_less11: Nazwa twórcy musi mieć mniej niż 11 znaków.
+    name_must_between: Nazwy muszą mieć od 3 do 10 znaków.
+  message_error:
+    failed_create_mii_db:
+      title: Nie udało się stworzyć bazy danych dla Mii
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: Jeden lub więcej z zaznaczonych Mii jest ulubiony. Mii mogą być tylko
+        usunięte jeżeli nie są z listy ulubionych by zapobiec przed przypadkowym usunięciem.
+      title: Nie można usunąć ulubionych Mii
+  page_title:
+    my_miis: Moje Mii
+  placeholder:
+    enter_mii_name: Wpisz imię Mii...
+  popup_title:
+    mii_editor: Edytor Mii
+    mii_selector: Selektor Mii
+  question:
+    sure_delete:
+      extra: Usuwanie jest nie odwracalne.
+      title: Jesteś pewien, że chcesz usunąć %{name}?
+      title_miis: Jesteś pewien, że chcesz usunąć %{amount} Mii?
+  snackbar_error:
+    mii_failure_create: Nie udało się stworzyć Mii "%{error}"
+    mii_failure_duplicate: Nie udało się skopiować Mii "%{error}"
+    mii_failure_get: Nie udało się zdobyć Mii "%{error}"
+    mii_failure_save: Nie udało się zapisać Mii "%{error}"
+    mii_failure_update: Nie udało się zaktualizować Mii "%{error}"
+  snackbar_success:
+    created_duplicate: Stworzono kopie "%{name}"
+    created_duplicates_miis: Stworzono %{amount} kopi Mii
+    deleted: Usunięto "%{name}"
+    deleted_miis: Usunięto %{amount} Mii
+    mii_added: Mii został dodany do twoich Mii
+    saved_mii: Zapisano Mii "%{name}" do pliku "%{fileName}"
+  snackbar_warning:
+    cant_save_mii: Nie można zapisać Mii
+    no_mii_delete: Wygląda na to, że nie było żadnych Mii do usunięcia
+    no_mii_export: Wygląda na to, że nie było żadnych Mii do eksportowania
+  state:
+    loading: Ładowanie...
+  time:
+    days:
+      one: 1 dzień
+      other: "%{count} dni"
+    hours:
+      one: 1 godz
+      other: "%{count} godz"
+    minutes:
+      one: 1 min
+      other: "%{count} min"
+    seconds:
+      one: 1 sek
+      other: "%{count} sek"
+  value:
+    language:
+      arabic: Arabski
+      chinese: Chinski
+      czech: Czeski
+      dutch: Holenderski
+      english: Angielski
+      finnish: Fiński
+      france: Francuski
+      german: Niemiecki
+      italian: Włoski
+      japanese: Japoński
+      korean: Koreański
+      norwegian: Norweski
+      polish: Polski
+      portuguese: Portugalski
+      russian: Rosyjski
+      spanish: Hiszpański
+      turkish: Turecki

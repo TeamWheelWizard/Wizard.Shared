@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <RootNamespace>WheelWizard</RootNamespace>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+        <NoWarn>$(NoWarn);AVLN3001</NoWarn>
+        <Copyright>GNU v3.0</Copyright>
+        <!-- hosts pass configurations like Release-Windows, which the sdk does not optimize -->
+        <Optimize Condition="$(Configuration.StartsWith('Release'))">true</Optimize>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia" Version="12.1.4" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <AvaloniaResource Include="Resources\Fonts\*.ttf" />
+        <AvaloniaResource Include="Resources\Images\*.png" />
+    </ItemGroup>
+    <Import Project="Localization/Localization.props" />
+    <ItemGroup>
+        <InternalsVisibleTo Include="WheelWizard;WheelWizard.Test;WheelWizard.UI.Test;Wizard.Mii;WiiWizard.UI" />
+    </ItemGroup>
+</Project>

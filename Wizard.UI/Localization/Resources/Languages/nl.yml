@@ -1,0 +1,151 @@
+---
+nl:
+  action:
+    apply: Toepassen
+    back: Terug
+    browse: Zoeken
+    cancel: Annuleren
+    change: Veranderen
+    delete: Verwijderen
+    duplicate: Dupliceer
+    edit: Bewerken
+    export: Exporteren
+    favorite: Voeg toe aan favorieten
+    import: Importeren
+    install: Installeren
+    more_actions: Meer acties
+    'no': Nee
+    ok: Oké
+    open: Open
+    open_folder: Open map
+    play: Speel
+    randomize: Willekeurig
+    save: Opslaan
+    unfavorite: Verwijder uit favorieten
+    update: Updaten...
+    'yes': Ja
+  attribute:
+    mii:
+      beard_type: Baard
+      creator_name: Gemaakt door
+      default_name: Nieuwe Mii
+      eyebrow_type: Wenkbrauw
+      facial_feature: Gezichtseigenschap
+      fav_color: Lievelingskleur
+      gender: Geslacht
+      gender_female: Vrouw
+      gender_male: Man
+      glasses_color: Brilkleur
+      glasses_type: Brilvorm
+      hair_color: Haarkleur
+      hair_type: Haartype
+      head_shape: Hoofdvorm
+      height: Lengte
+      horizontal_position: Horizontale positie (links/rechts)
+      irish_color: Oogkleur
+      mirror_hair: Haar spiegelen
+      mouth_type: Mond
+      mustache_size: Snorgrootte
+      mustache_type: Snor
+      mustache_vertical_position: Verticale snorpositie (omhoog/omlaag)
+      name: Mii-naam
+      nose_type: Neusvorm
+      rotation: Rotatie (links/rechts)
+      size: Grootte
+      skin_color: Huidskleur
+      space_between: Tussenruimte
+      vertical_position: Verticale positie (omhoog/omlaag)
+      width: Breedte
+    mii_section:
+      eyebrows: Wenkbrauwen
+      eyes: Ogen
+      face: Gezicht
+      facial_hair: Gezichtshaar
+      general: Algemeen
+      glasses: Bril
+      hair: Haar
+      lips: Lippen
+      mole: Moedervlek
+      nose: Neus
+  empty_content:
+    no_miis: We kunnen de Mii-data van jouw systeem niet aflezen. Zorg ervoor dat
+      je het spel minimaal één keer hebt gespeeld.
+    no_miis_title: Je hebt nog geen Mii's!
+  helper_note:
+    creator_name_less11: Naam moet korter dan 11 tekens zijn.
+    name_must_between: Naam moet tussen de 3 en 10 tekens lang zijn.
+  helper_text:
+    optional: Optioneel
+  message_error:
+    failed_create_mii_db:
+      title: Creëren van Mii-database mislukt.
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: Eén of meer van de geselecteerde Mii's is een favoriet. Mii's kunnen
+        alleen worden verwijderd als ze geen favoriet zijn, om onbedoelde verwijderingen
+        te voorkomen.
+      title: Kan favoriete Mii('s) niet verwijderen.
+  page_title:
+    my_miis: Mijn Mii's
+  placeholder:
+    enter_mii_name: Vul Mii-naam in...
+  popup_title:
+    mii_editor: Mii-editor
+    mii_selector: Mii-selector
+  question:
+    sure_delete:
+      extra: Verwijderen is permanent en kan niet ongedaan worden gemaakt.
+      title: Weet je zeker dat je %{name} wil verwijderen?
+      title_miis: Weet je zeker dat je %{amount} Mii's wil verwijderen?
+  snackbar_error:
+    mii_failure_create: Creëren van Mii "%{error}" mislukt.
+    mii_failure_deserialize: Verwerken van Mii "%{error}" mislukt.
+    mii_failure_duplicate: Kopiëren van Mii "%{error}" mislukt.
+    mii_failure_get: Verkrijgen van Mii "%{error}" mislukt.
+    mii_failure_save: Opslaan van Mii "%{error}" mislukt.
+    mii_failure_serialize: Omzetten van Mii "%{error}" mislukt.
+    mii_failure_update: Updaten van Mii "%{error}" mislukt.
+  snackbar_success:
+    created_duplicate: Kopie gemaakt van "%{name}".
+    created_duplicates_miis: "%{amount} kopieën gemaakt van Mii."
+    deleted: '"%{name}" verwijderd.'
+    deleted_miis: "%{amount} Mii's verwijderd."
+    mii_added: Mii is toegevoegd aan "Mijn Mii's".
+    saved_mii: Mii "%{name}" is opgeslagen in het bestand "%{fileName}".
+  snackbar_warning:
+    cant_save_mii: Kan Mii niet opslaan.
+    no_mii_delete: Er zijn geen Mii's om te verwijderen.
+    no_mii_export: Er zijn geen Mii's om te exporteren.
+  state:
+    loading: Laden...
+  time:
+    days:
+      one: 1 dag
+      other: "%{count} dagen"
+    hours:
+      one: 1 uur
+      other: "%{count} uren"
+    minutes:
+      one: 1 minuut
+      other: "%{count} minuten"
+    seconds:
+      one: 1 seconde
+      other: "%{count} secondes"
+  value:
+    language:
+      arabic: Arabisch
+      chinese: Chinees
+      czech: Tsjechisch
+      dutch: Nederlands
+      english: Engels
+      finnish: Fins
+      france: Frans
+      german: Duits
+      italian: Italiaans
+      japanese: Japans
+      korean: Koreaans
+      norwegian: Noors
+      portuguese: Portugees
+      russian: Russisch
+      spanish: Spaans
+      turkish: Turks

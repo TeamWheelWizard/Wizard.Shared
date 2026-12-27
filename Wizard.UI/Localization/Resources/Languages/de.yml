@@ -1,0 +1,163 @@
+---
+de:
+  action:
+    apply: Anwenden
+    back: Zurück
+    browse: Durchsuchen
+    cancel: Beenden
+    change: Ändern
+    delete: Löschen
+    duplicate: Duplizieren
+    edit: Bearbeiten
+    export: Exportieren
+    favorite: Favorisieren
+    import: Importieren
+    install: Installieren
+    'no': Nein
+    ok: Ok
+    open: Öffnen
+    open_folder: Ordner öffnen
+    play: Spielen
+    randomize: Zufällig
+    refresh: Neu laden
+    retry: Erneut versuchen
+    save: Speichern
+    unfavorite: Entfavorisieren
+    update: Aktualisieren
+    'yes': Ja
+  attribute:
+    mii:
+      beard_type: Bart-Typ
+      creator_name: Ersteller-Name
+      default_name: Neues Mii
+      eyebrow_type: Augenbrauenform
+      facial_feature: Gesichtsmerkmale
+      fav_color: Lieblingsfarbe
+      gender: Geschlecht
+      gender_female: Weiblich
+      gender_male: Männlich
+      glasses_color: Brillenfarbe
+      glasses_type: Brillenform
+      hair_color: Haarfarbe
+      hair_type: Frisur
+      head_shape: Kopfform
+      height: Größe
+      horizontal_position: Horizontale Position (links/rechts)
+      irish_color: Augenfarbe
+      mirror_hair: Frisur spiegeln
+      mouth_type: Mundform
+      mustache_size: Bartgröße
+      mustache_type: Bartform
+      mustache_vertical_position: Vertikale Bartposition (hoch/runter)
+      name: Mii Name
+      nose_type: Nasenform
+      rotation: Drehen (links/rechts)
+      size: Größe
+      skin_color: Hautfarbe
+      space_between: Abstand dazwischen
+      vertical_position: Vertikale Position (hoch/runter)
+      width: Breite
+    mii_section:
+      eyebrows: Augenbrauen
+      eyes: Augen
+      face: Gesicht
+      facial_hair: Gesichtsbehaarung
+      general: Allgemein
+      glasses: Brillen
+      hair: Frisur
+      lips: Lippen
+      mole: Leberfleck
+      nose: Nase
+  empty_content:
+    no_mii_name: Unbekannter Spieler
+    no_miis: Die Mii-Daten können nicht von deinem System geladen werden. Stelle sicher,
+      dass du dein Spiel mindestens einmal gestartet hast.
+    no_miis_title: Noch keine Miis erstellt!
+  helper_note:
+    creator_name_less11: Name des Ersteller muss weniger als 11 Zeichen lang sein.
+    name_must_between: Namen müssen zwischen 3 und 10 Zeichen lang sein.
+  helper_text:
+    optional: Optional
+  message_error:
+    failed_create_mii_db:
+      title: Fehler beim Erstellen der Mii-Datenbank.
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: Ein oder mehrere der ausgewählten Mii(s) ist ein Favorit. Miis, die als
+        Favorit markiert wurden, müssen zuerst entfavorisiert werden, um versehentlichen
+        Löschungen vorzubeugen.
+      title: Als Favorit markierte Miis können nicht gelöscht werden.
+  page_title:
+    my_miis: Meine Miis
+  placeholder:
+    enter_mii_name: Mii-Namen eingeben...
+  popup_title:
+    mii_editor: Mii Maker
+    mii_selector: Mii auswählen
+  question:
+    sure_delete:
+      extra: Löschen ist permanent und kann nicht rückgängig gemacht werden
+      title: Bist du sicher, dass du %{name} löschen möchtest?
+      title_miis: Bist du sicher, dass du %{amount} Miis löschen möchtest?
+  snackbar_error:
+    mii_failure_create: Mii '%{error}' konnte nicht erstellt werden.
+    mii_failure_deserialize: Daten von Mii '%{error}' konnten nicht deserialisiert
+      werden.
+    mii_failure_duplicate: Mii '%{error}' konnte nicht dupliziert werden.
+    mii_failure_get: Mii '%{error}' konnte nicht abgerufen werden.
+    mii_failure_save: Mii '%{error}' konnte nicht gespeichert werden.
+    mii_failure_serialize: Daten von Mii '%{error}' konnten nicht serialisiert werden.
+    mii_failure_update: Mii '%{error}' konnte nicht aktualisiert werden.
+  snackbar_success:
+    created_duplicate: "%{name} wurde dupliziert"
+    created_duplicates_miis: "%{amount} duplizierte Miis erstellt"
+    deleted: "'%{name}' wurde gelöscht"
+    deleted_miis: "%{amount} Miis wurden gelöscht"
+    mii_added: Mii zu deinen Miis hinzugefügt
+    saved_mii: Mii '%{name}' wurde als Datei '%{fileName}' gespeichert
+  snackbar_warning:
+    cant_save_mii: Mii konnte nicht gespeichert werden.
+    mii_invalid: Dieser Spieler hat keine gültigen Mii-Daten
+    no_mii_delete: Es gab keine Miis zum Löschen.
+    no_mii_export: Es gab keine Miis zum Exportieren.
+  state:
+    loading: Lädt...
+  time:
+    days:
+      one: 1 Tag
+      other: "%{count} Tage"
+    hours:
+      one: 1 Stunde
+      other: "%{count} Stunden"
+    last_24_hours: Letzte 24 Stunden
+    last_30_days: Letzte 30 Tage
+    last_60_days: Letzte 60 Tage
+    last_7_days: Letzte 7 Tage
+    lifetime: Insgesamt
+    lifetime_history: Gesamter Verlauf
+    minutes:
+      one: 1 Minute
+      other: "%{count} Minuten"
+    past_n_days_with_range: Vergangene %{days} Tage (%{fromDate} bis %{toDate})
+    seconds:
+      one: 1 Sekunde
+      other: "%{count} Sekunden"
+  value:
+    language:
+      arabic: Arabisch
+      chinese: Chinesisch
+      czech: Tschechisch
+      dutch: Niederländisch
+      english: Englisch
+      finnish: Finnisch
+      france: Französisch
+      german: Deutsch
+      italian: Italienisch
+      japanese: Japanisch
+      korean: Koreanisch
+      norwegian: Norwegisch
+      polish: Polnisch
+      portuguese: Portugisisch
+      russian: Russisch
+      spanish: Spanisch
+      turkish: Türkisch

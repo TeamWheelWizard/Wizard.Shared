@@ -1,0 +1,210 @@
+---
+en:
+  action:
+    apply: Apply
+    back: Back
+    browse: Browse
+    cancel: Cancel
+    change: Change
+    delete: Delete
+    duplicate: Duplicate
+    edit: Edit
+    export: Export
+    favorite: Favorite
+    import: Import
+    install: Install
+    keep_editing: Keep editing
+    leave: Leave
+    more_actions: More actions
+    'no': 'No'
+    ok: Ok
+    open: Open
+    open_folder: Open Folder
+    play: Play
+    randomize: Randomize
+    redo: Redo
+    refresh: Refresh
+    retry: Retry
+    save: Save
+    surprise_me: Surprise me
+    undo: Undo
+    unfavorite: Unfavorite
+    update: Update
+    'yes': 'Yes'
+  attribute:
+    mii:
+      beard_type: Beard Type
+      creator_name: Creator Name
+      default_name: New Mii
+      eyebrow_type: Eyebrow Type
+      facial_feature: Facial Feature
+      fav_color: Favorite Color
+      gender: Gender
+      gender_female: Female
+      gender_male: Male
+      glasses_color: Glasses Color
+      glasses_type: Glasses Type
+      hair_color: Hair Color
+      hair_type: Hair Type
+      head_shape: Head Shape
+      height: Height
+      horizontal_position: Horizontal Position (Left/Right)
+      irish_color: Eye Color
+      mirror_hair: Mirror Hair
+      mouth_type: Mouth Type
+      mustache_size: Mustache Size
+      mustache_type: Mustache Type
+      mustache_vertical_position: Mustache Vertical Position (Up/Down)
+      name: Mii Name
+      nose_type: Nose Type
+      rotation: Rotation (Rotate Left/Right)
+      size: Size
+      skin_color: Skin Color
+      space_between: Spacing in between
+      vertical_position: Vertical Position (Up/Down)
+      width: Width
+    mii_feature:
+      baggy_eyes: Baggy eyes
+      cheeks: Rosy cheeks
+      cheeks_and_eyes: Rosy cheeks and eyes
+      chin: Chin line
+      chiseled: Chiseled
+      eye_shadow: Eye shadow
+      freckles: Freckles
+      mouth_corners: Mouth lines
+      none: None
+      stubble: Stubble
+      tired: Tired
+      wrinkles: Wrinkles
+    mii_section:
+      body: Body
+      eyebrows: Eyebrows
+      eyes: Eyes
+      face: Face
+      facial_hair: Facial Hair
+      general: General
+      glasses: Glasses
+      hair: Hair
+      head: Head
+      info: Info
+      lips: Lips
+      mole: Mole
+      nose: Nose
+  component:
+    dropdown:
+      empty: No options found
+      remove: Remove %{option}
+      search_placeholder: Search...
+    input:
+      invalid_number: Enter a number
+  empty_content:
+    no_mii_name: Unknown Player
+    no_miis: We can't read the Mii data from your system. Make sure you started the
+      game at least once
+    no_miis_title: No Miis yet!
+  helper_note:
+    creator_name_less11: Creator name must be less than 11 characters long.
+    name_must_between: Names must be between 3 and 10 characters long.
+  helper_text:
+    optional: Optional
+  hover:
+    mii_editor:
+      add: Add %{part}
+      bigger: Bigger
+      color: Color
+      flip: Flip
+      hat_off: Take the Santa hat off
+      hat_on: Put the Santa hat on
+      next: Next
+      previous: Previous
+      remove: Remove %{part}
+      rotate_left: Rotate left
+      rotate_right: Rotate right
+      smaller: Smaller
+  message_error:
+    failed_create_mii_db:
+      title: Failed to create Mii database
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: One or more of the selected Mii(s) is a favorite. Miis can only be deleted
+        if they are not favorites to prevent accidental deletions.
+      title: Cannot delete favorite Mii(s)
+  page_title:
+    my_miis: My Miis
+  placeholder:
+    enter_mii_name: Enter Mii name...
+  popup_title:
+    mii_editor: Mii Editor
+    mii_selector: Mii Selector
+  question:
+    leave_mii_editor:
+      extra: Your changes to this Mii will be lost.
+      title: Leave without saving?
+    sure_delete:
+      extra: Deleting is permanent and cannot be undone.
+      title: Are you sure you want to delete %{name}?
+      title_miis: Are you sure you want to delete %{amount} Miis?
+  snackbar_error:
+    mii_failure_create: Failed to create Mii '%{error}'
+    mii_failure_deserialize: Failed to deserialize Mii '%{error}'
+    mii_failure_duplicate: Failed to duplicate Mii(s) '%{error}'
+    mii_failure_get: Failed to get Mii '%{error}'
+    mii_failure_save: Failed to save Mii '%{error}'
+    mii_failure_serialize: Failed to serialize Mii '%{error}'
+    mii_failure_update: Failed to update Mii '%{error}'
+  snackbar_success:
+    created_duplicate: Created duplicate of '%{name}'
+    created_duplicates_miis: Created %{amount} duplicate Miis
+    deleted: Deleted '%{name}'
+    deleted_miis: Deleted %{amount} Miis
+    mii_added: Mii has been added to your Miis
+    saved_mii: Saved Mii '%{name}' to file '%{fileName}'
+  snackbar_warning:
+    cant_save_mii: Can't Save Mii
+    mii_invalid: This player has no valid Mii data.
+    no_mii_delete: It seems there where no Miis to delete
+    no_mii_export: It seems there where no Miis to export
+  state:
+    loading: Loading...
+  text:
+    pick_your_mii: Pick your Mii
+    pick_your_mii_extra: Click one to start, or roll the dice.
+  time:
+    days:
+      one: 1 day
+      other: "%{count} days"
+    hours:
+      one: 1 hour
+      other: "%{count}  hours"
+    last_24_hours: Last 24 hours
+    last_30_days: Last 30 days
+    last_60_days: Last 60 days
+    last_7_days: Last 7 days
+    lifetime: Lifetime
+    lifetime_history: Lifetime history
+    minutes:
+      one: 1 minute
+      other: "%{count} minutes"
+    past_n_days_with_range: Past %{days} days (%{fromDate} to %{toDate})
+    seconds:
+      one: 1 second
+      other: "%{count} seconds"
+  value:
+    language:
+      arabic: Arabic
+      chinese: Chinese
+      czech: Czech
+      dutch: Dutch
+      english: English
+      finnish: Finnish
+      france: French
+      german: German
+      italian: Italian
+      japanese: Japanese
+      korean: Korean
+      norwegian: Norwegian
+      polish: Polish
+      portuguese: Portuguese
+      russian: Russian
+      spanish: Spanish
+      turkish: Turkish

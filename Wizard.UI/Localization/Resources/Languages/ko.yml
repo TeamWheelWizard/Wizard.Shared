@@ -1,0 +1,146 @@
+---
+ko:
+  action:
+    apply: 적용
+    back: 뒤로 가기
+    browse: 검색
+    cancel: 취소
+    delete: 삭제
+    duplicate: 복사
+    edit: 수정
+    export: 내보내기
+    favorite: 즐겨찾기
+    import: 불러오기
+    install: 설치
+    'no': 아니오
+    ok: OK
+    open_folder: 폴더 열기
+    play: 플레이
+    randomize: 랜덤
+    save: 저장
+    unfavorite: 즐겨찾기 해제
+    update: 업데이트
+    'yes': 네
+  attribute:
+    mii:
+      beard_type: 수염 타입
+      creator_name: 제작자 이름
+      default_name: 새로운 Mii
+      eyebrow_type: 눈썹 타입
+      facial_feature: 얼굴 특징
+      fav_color: 좋아하는 색상
+      gender: 성별
+      gender_female: 여성
+      gender_male: 남성
+      glasses_color: 안경 색상
+      glasses_type: 안경 타입
+      hair_color: 머리카락 색상
+      hair_type: 머리카락 타입
+      head_shape: 얼굴형
+      height: 키
+      horizontal_position: 수평 위치(왼쪽/오른쪽)
+      irish_color: 눈 색상
+      mirror_hair: 머리카락 반전
+      mouth_type: 입 종류
+      mustache_size: 콧수염 크기
+      mustache_type: 콧수염 종류
+      mustache_vertical_position: 콧수염 수직 위치(위/아래)
+      name: Mii 이름
+      nose_type: 코 종류
+      rotation: 회전(반시계/시계 방향)
+      size: 사이즈
+      skin_color: 피부 색
+      space_between: 간격
+      vertical_position: 수직 위치 (위/아래)
+      width: 폭
+    mii_section:
+      eyebrows: 눈썹
+      eyes: 눈
+      face: 얼굴
+      facial_hair: 수염
+      general: 정보
+      glasses: 안경
+      hair: 머리카락
+      lips: 입술
+      mole: 점
+      nose: 코
+  empty_content:
+    no_miis: Mii 데이터를 읽을 수 없습니다. 게임을 한 번 이상 실행하십시오.
+    no_miis_title: 아직 Mii가 없어요!
+  helper_note:
+    creator_name_less11: 작성자 이름은 반드시 10자 이내여야 합니다.
+    name_must_between: 이름은 반드시 3~10자 내여야 합니다.
+  helper_text:
+    optional: 옵션
+  message_error:
+    failed_create_mii_db:
+      title: Mii 데이터베이스 작성에 실패했습니다.
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: 하나 이상의 Mii가 즐겨찾기 되었습니다. 즐겨찾기 된 Mii는 실수로 삭제되는것을 막습니다. 삭제를 하고 싶으실 땐 즐겨찾기를
+        해제해 주세요
+      title: 즐겨찾기 된 Mii는 삭제할 수 없습니다
+  page_title:
+    my_miis: 나의 Mii
+  placeholder:
+    enter_mii_name: Mii의 이름을 입력하세요...
+  popup_title:
+    mii_editor: Mii 에디터
+    mii_selector: Mii 셀렉터
+  question:
+    sure_delete:
+      extra: 삭제는 영구적이며, 되돌릴 수 없습니다
+      title: "%{name}을/를 지우시겠습니까?"
+      title_miis: "%{amount}Mii를 삭제하시겠습니까?"
+  snackbar_error:
+    mii_failure_create: Mii ‘%{error}’ 생성에 실패했습니다
+    mii_failure_deserialize: Mii ‘%{error}’ 복원에 실패했습니다
+    mii_failure_duplicate: Mii ‘%{error}’ 복제에 실패했습니다
+    mii_failure_get: Mii ‘%{error}’ 을/를 가져오는 데 실패했습니다
+    mii_failure_save: Mii ‘%{error}’ 저장에 실패했습니다
+    mii_failure_serialize: Mii ‘%{error}’ 변환에 실패했습니다
+    mii_failure_update: Mii ‘%{error}’ 업데이트를 실패했습니다
+  snackbar_success:
+    created_duplicate: "%{name}'를 복제했습니다"
+    created_duplicates_miis: 다음의 '%{amount}' Mii를 복제했습니다
+    deleted: "%{name}'를 삭제했습니다"
+    deleted_miis: 다음의 '%{amount}' Mii를 삭제했습니다
+    mii_added: 당신의 Mii에 해당 Mii를 추가했습니다
+    saved_mii: Mii ‘%{name}'을/를 파일 ’%{fileName}'에 저장했습니다
+  snackbar_warning:
+    cant_save_mii: Mii를 저장할 수 없습니다
+    no_mii_delete: 삭제할 수 있는 Mii가 없습니다
+    no_mii_export: 추출할 수 있는 Mii가 없습니다
+  state:
+    loading: 로딩 중...
+  time:
+    days:
+      one: 1일
+      other: "%{count}일"
+    hours:
+      one: 1시간
+      other: "%{count}시간"
+    minutes:
+      one: 1분
+      other: "%{count}분"
+    seconds:
+      one: 1초
+      other: "%{count}초"
+  value:
+    language:
+      arabic: 아랍어
+      chinese: 중국어
+      czech: 체코어
+      dutch: 네덜란드어
+      english: 영어
+      finnish: 핀란드어
+      france: 프랑스어
+      german: 독일어
+      italian: 이탈리아어
+      japanese: 일본어
+      korean: 한국어
+      norwegian: 노르웨이어
+      portuguese: 포르투갈어
+      russian: 러시아어
+      spanish: 스페인어
+      turkish: 튀르키예어

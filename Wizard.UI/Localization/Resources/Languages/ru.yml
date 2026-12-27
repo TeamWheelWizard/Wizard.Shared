@@ -1,0 +1,139 @@
+---
+ru:
+  action:
+    apply: Применить
+    back: Назад
+    browse: Выбрать
+    cancel: Отменить
+    delete: Удалить
+    duplicate: Дублировать
+    edit: Редактировать
+    export: Экспортировать
+    favorite: Избранное
+    import: Импортировать
+    install: Установить
+    'no': Нет
+    ok: OK
+    open_folder: Открыть папку
+    play: Играть
+    randomize: Случайный
+    save: Сохранить
+    unfavorite: Убрать из избранного
+    update: Обновить
+    'yes': Да
+  attribute:
+    mii:
+      beard_type: Тип бороды
+      creator_name: Имя автора
+      default_name: Новый Mii
+      eyebrow_type: Тип бровей
+      facial_feature: Детали лица
+      fav_color: Любимый цвет
+      gender: Пол
+      gender_female: Женский
+      gender_male: Мужской
+      glasses_color: Цвет очков
+      glasses_type: Тип очков
+      hair_color: Цвет волос
+      hair_type: Тип волос
+      head_shape: Форма лица
+      height: Высота
+      horizontal_position: По горизонтали (влево/вправо)
+      irish_color: Цвет глаз
+      mirror_hair: Отразить волосы
+      mouth_type: Тип рта
+      mustache_size: Размер усов
+      mustache_type: Тип усов
+      mustache_vertical_position: Усы по вертикали (вверх/вниз)
+      name: Имя Mii
+      nose_type: Тип носа
+      rotation: Поворот (влево/вправо)
+      size: Размер
+      skin_color: Цвет кожи
+      space_between: Пространство между глазами
+      vertical_position: По вертикали (вверх/вниз)
+      width: Ширина
+    mii_section:
+      eyebrows: Брови
+      eyes: Глаза
+      face: Лицо
+      facial_hair: Усы и борода
+      general: Основное
+      glasses: Очки
+      hair: Волосы
+      lips: Губы
+      mole: Родинка
+      nose: Нос
+  empty_content:
+    no_miis_title: У вас еще нет Mii!
+  helper_note:
+    creator_name_less11: Имя создателя должно быть длиной в меньше 11 символов.
+    name_must_between: Имена должны быть длиной от 3 до 10 символов.
+  message_error:
+    failed_create_mii_db:
+      title: Не удалось создать базу Mii.
+  message_warning:
+    cannot_delete_fav_mii:
+      title: Не удалось удалить избранного(-ых) Mii
+  page_title:
+    my_miis: Мои Mii
+  placeholder:
+    enter_mii_name: Введите имя Mii...
+  popup_title:
+    mii_editor: Редактор Mii
+    mii_selector: Выбор Mii
+  question:
+    sure_delete:
+      extra: Удаление является необратимым и не может быть отменено.
+      title: Вы уверены что хотите удалить %{name}?
+      title_miis: Вы уверены, что хотите удалить %{amount} Mii?
+  snackbar_error:
+    mii_failure_create: Не удалось создать Mii '%{error}'
+    mii_failure_deserialize: Не удалось импортировать Mii '%{error}'
+    mii_failure_duplicate: Не удалось дублировать Mii '%{error}'
+    mii_failure_get: Не удалось получить Mii '%{error}'
+    mii_failure_save: Не удалось сохранить Mii '%{error}'
+    mii_failure_serialize: Не удалось экспортировать Mii '%{error}'
+    mii_failure_update: Не удалось обновить Mii '%{error}'
+  snackbar_success:
+    created_duplicate: Создан дубликат '%{name}'
+    created_duplicates_miis: Создано '%{amount}' дубликатов Mii
+    deleted: "%{name}' удалено"
+    deleted_miis: Удалено '%{amount}' Mii
+    mii_added: Mii добавлен в ваши Mii
+    saved_mii: Mii '%{name}' сохранён в '%{fileName}'
+  snackbar_warning:
+    cant_save_mii: Нельзя сохранить Mii
+  state:
+    loading: Загрузка...
+  time:
+    days:
+      one: 1 день
+      other: "%{count} дн."
+    hours:
+      one: 1 ч
+      other: "%{count} ч"
+    minutes:
+      one: 1 мин
+      other: "%{count} мин"
+    seconds:
+      one: 1 сек
+      other: "%{count} сек"
+  value:
+    language:
+      arabic: Арабский
+      chinese: Китайский
+      czech: Чешский
+      dutch: Нидерландский
+      english: Английский
+      finnish: Финский
+      france: Французский
+      german: Немецкий
+      italian: Итальянский
+      japanese: Японский
+      korean: Корейский
+      norwegian: Норвежский
+      portuguese: Португальский
+      russian: Русский
+      spanish: Испанский
+      turkish: Турецкий

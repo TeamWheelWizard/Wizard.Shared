@@ -1,0 +1,145 @@
+---
+ja:
+  action:
+    apply: 適用
+    back: 戻る
+    browse: 探す
+    cancel: キャンセル
+    delete: 削除
+    duplicate: コピー
+    edit: 編集
+    export: エクスポート
+    favorite: お気に入り
+    import: インポート
+    install: インストール
+    'no': いいえ
+    ok: OK
+    open_folder: フォルダを開く
+    play: プレイ
+    randomize: ランダム
+    save: 保存
+    unfavorite: お気に入り解除
+    update: アップデート
+    'yes': はい
+  attribute:
+    mii:
+      beard_type: ひげの種類
+      creator_name: 作成者の名前
+      default_name: 新しいMii
+      eyebrow_type: 眉毛の種類
+      facial_feature: 顔立ち
+      fav_color: 好きな色
+      gender: 性別
+      gender_female: 女
+      gender_male: 男
+      glasses_color: メガネの色
+      glasses_type: メガネの種類
+      hair_color: 髪の色
+      hair_type: 髪の種類
+      head_shape: 顔の形
+      height: 高さ
+      horizontal_position: 横の位置 (左/右)
+      irish_color: 目の色
+      mirror_hair: 髪型の反転
+      mouth_type: 口の種類
+      mustache_size: 口ひげの大きさ
+      mustache_type: 口ひげの種類
+      mustache_vertical_position: 口ひげの縦の位置 (上/下)
+      name: Miiの名前
+      nose_type: 鼻の種類
+      rotation: 回転 (左/右に回転する)
+      size: 大きさ
+      skin_color: 肌の色
+      space_between: 間隔
+      vertical_position: 縦の位置 (上/下)
+      width: 幅
+    mii_section:
+      eyebrows: 眉毛
+      eyes: 目
+      face: 顔
+      facial_hair: ひげ
+      general: 一般
+      glasses: メガネ
+      hair: 髪
+      lips: 口
+      mole: ホクロ
+      nose: 鼻
+  empty_content:
+    no_miis: Miiのデータを読み込めません。必ず一度はゲームを起動してください。
+    no_miis_title: まだMiiがありません！
+  helper_note:
+    creator_name_less11: 作成者の名前の長さは10文字以下にしてください
+    name_must_between: 名前の長さは3文字から10文字にしてください
+  helper_text:
+    optional: 任意
+  message_error:
+    failed_create_mii_db:
+      title: Miiの情報の作成に失敗しました
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: 選択したMiiのうち1体以上がお気に入りに設定されています。誤って削除してしまうのを防ぐため、お気に入りに設定されていないMiiのみ削除できます
+      title: お気に入りのMiiは削除できません
+  page_title:
+    my_miis: 自分のMii
+  placeholder:
+    enter_mii_name: Miiの名前を入力してください...
+  popup_title:
+    mii_editor: Miiエディター
+    mii_selector: Miiセレクター
+  question:
+    sure_delete:
+      extra: 削除は永久的であり、元に戻すことはできません
+      title: "%{name}を削除してもよろしいですか？"
+      title_miis: "%{amount}Miiを削除してもよろしいですか？"
+  snackbar_error:
+    mii_failure_create: Mii '%{error}'の作成に失敗しました
+    mii_failure_deserialize: Mii '%{error}'の復元に失敗しました
+    mii_failure_duplicate: Mii '%{error}'のコピーに失敗しました
+    mii_failure_get: Mii '%{error}'の取得に失敗しました
+    mii_failure_save: Mii '%{error}'の保存に失敗しました
+    mii_failure_serialize: Mii '%{error}'の変換に失敗しました
+    mii_failure_update: Mii '%{error}'のアップデートに失敗しました
+  snackbar_success:
+    created_duplicate: "%{name}'のコピーを作成しました"
+    created_duplicates_miis: "%{amount}Miiのコピーを作成しました"
+    deleted: "%{name}'を削除しました"
+    deleted_miis: "%{amount}Miiを削除しました"
+    mii_added: MiiはあなたのMiiに追加されました
+    saved_mii: Mii '%{name}'をファイル '%{fileName}'に保存しました
+  snackbar_warning:
+    cant_save_mii: Miiを保存できません
+    no_mii_delete: 削除するMiiが存在しないようです
+    no_mii_export: エクスポートできるMiiがなかったようです
+  state:
+    loading: ロード中...
+  time:
+    days:
+      one: 1日
+      other: "%{count}日"
+    hours:
+      one: 1時間
+      other: "%{count}時間"
+    minutes:
+      one: 1分
+      other: "%{count}分"
+    seconds:
+      one: 1秒
+      other: "%{count}秒"
+  value:
+    language:
+      arabic: アラビア語
+      chinese: 中国語
+      czech: チェコ語
+      dutch: オランダ語
+      english: 英語
+      finnish: フィンランド語
+      france: フランス語
+      german: ドイツ語
+      italian: イタリア語
+      japanese: 日本語
+      korean: 韓国語
+      norwegian: ノルウェー語
+      portuguese: ポルトガル語
+      russian: ロシア語
+      spanish: スペイン語
+      turkish: トルコ語

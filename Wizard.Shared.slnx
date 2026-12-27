@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Wizard.UI/Wizard.UI.csproj" />
+  <Project Path="Wizard.Mii/Wizard.Mii.csproj" />
+</Solution>

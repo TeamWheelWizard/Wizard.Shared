@@ -1,0 +1,26 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- needs FluentTheme before it and WizardResources in the application resources -->
+    <StyleInclude Source="avares://Wizard.UI/Styles/Styles/WindowStyles.axaml" />
+    <!-- only used by the designer -->
+    <StyleInclude Source="avares://Wizard.UI/DesignTime/Controls/MultiColorExampleComponent.axaml" />
+
+    <StyleInclude Source="avares://Wizard.UI/Styles/Styles/ButtonStyles.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Styles/Styles/TextStyles.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Styles/Styles/MiscStyles.axaml" />
+
+    <StyleInclude Source="avares://Wizard.UI/Components/MultiColoredIcon.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/MultiIconRadioButton.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/IconLabel.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/ActionButton.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/SplitButton.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/Toggle.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/Dropdown.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/InputField.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/StatusBadge.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/EmptyPageInfo.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/FormFieldLabel.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/Spinner.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/ValueSlider.axaml" />
+    <StyleInclude Source="avares://Wizard.UI/Components/SegmentedControl.axaml" />
+</Styles>

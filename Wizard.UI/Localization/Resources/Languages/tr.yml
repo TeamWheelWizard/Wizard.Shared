@@ -1,0 +1,147 @@
+---
+tr:
+  action:
+    apply: Uygula
+    back: Geri
+    browse: Gözat
+    cancel: İptal
+    delete: Sil
+    duplicate: Çoğalt
+    edit: Düzenle
+    export: Dışa Aktar
+    favorite: Favorile
+    import: İçe Aktar
+    install: Yükle
+    'no': Hayır
+    ok: Tamam
+    open_folder: Klasörü Aç
+    play: Oyna
+    randomize: Rastgele Seç
+    save: Kaydet
+    unfavorite: Favoriyi kaldır
+    update: Güncelle
+    'yes': Evet
+  attribute:
+    mii:
+      beard_type: Sakal Tipi
+      creator_name: Yapımcı Adı
+      default_name: Yeni Mii
+      eyebrow_type: Kaş Tipi
+      facial_feature: Yüz Özelliği
+      fav_color: En Sevdiği Renk
+      gender: Cinsiyet
+      gender_female: Kadın
+      gender_male: Erkek
+      glasses_color: Gözlük Rengi
+      glasses_type: Gözlük Tipi
+      hair_color: Saç Rengi
+      hair_type: Saç Tipi
+      head_shape: Kafa Şekli
+      height: Boy
+      horizontal_position: Yatay Konum (Sağ/Sol)
+      irish_color: Göz Rengi
+      mirror_hair: Saç Yönünü Değiştir
+      mouth_type: Ağız Tipi
+      mustache_size: Bıyık Büyüklüğü
+      mustache_type: Bıyık Tipi
+      mustache_vertical_position: Bıyık Dikey Konumu (Yukarı/Aşağı)
+      name: Mii Adı
+      nose_type: Burun Tipi
+      rotation: Çevir (Sağa/Sola Çevir)
+      size: Boyut
+      skin_color: Ten Rengi
+      space_between: Arası Boşluk
+      vertical_position: Dikey Konum (Yukarı/Aşağı)
+      width: Genişlik
+    mii_section:
+      eyebrows: Kaşlar
+      eyes: Gözler
+      face: Yüz
+      facial_hair: Sakal Bıyık
+      general: Genel
+      glasses: Gözlük
+      hair: Saç
+      lips: Dudaklar
+      mole: Ben
+      nose: Burun
+  empty_content:
+    no_miis: Sisteminizden Mii bilgisini okuyamıyoruz. Oyunu en az bir kez başlattığınıza
+      emin olun.
+    no_miis_title: Şimdilik Mii yok!
+  helper_note:
+    creator_name_less11: Yapımcı adı 11 karakterden kısa olması gerekiyor.
+    name_must_between: Adın 3 ile 10 karakter arasında olması gerekiyor.
+  helper_text:
+    optional: Opsiyonel
+  message_error:
+    failed_create_mii_db:
+      title: Mii Veritabanı oluşturulamadı
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: Seçilen bir ya da daha fazla Mii favori olarak ayarlanmış. Mii'ler favori
+        iken yanlışlıkla silmeyi engellemek için silinemezler
+      title: Favori Mii silinemiyor
+  page_title:
+    my_miis: Benim Mii'lerim
+  placeholder:
+    enter_mii_name: Mii adı girin...
+  popup_title:
+    mii_editor: Mii Düzenleyicisi
+    mii_selector: Mii Seçici
+  question:
+    sure_delete:
+      extra: Silmek kalıcıdır ve geri alınamaz.
+      title: "%{name}'i silmek istediğinizden emin misiniz?"
+      title_miis: "%{amount} tane Mii'yi silmek istediğinize emin misiniz?"
+  snackbar_error:
+    mii_failure_create: Mii '%{error}' oluşturulamadı.
+    mii_failure_deserialize: Mii '%{error}' işlenemedi.
+    mii_failure_duplicate: Mii '%{error}' çoğaltılamadı.
+    mii_failure_get: Mii '%{error}' alınamadı.
+    mii_failure_save: Mii '%{error}' kaydedilemedi.
+    mii_failure_serialize: Mii '%{error}' işlenemedi.
+    mii_failure_update: Mii '%{error}' güncellenemedi.
+  snackbar_success:
+    created_duplicate: "%{name}' nin kopyası oluşturuldu."
+    created_duplicates_miis: "%{amount}' Mii kopyası oluşturuldu."
+    deleted: "%{name}' silindi."
+    deleted_miis: "%{amount}' Mii silindi"
+    mii_added: Mii, Mii'lerinize eklendi.
+    saved_mii: Mii '%{name}' '%{fileName}' dosyasına kaydedildi.
+  snackbar_warning:
+    cant_save_mii: Mii kaydedilemiyor.
+    no_mii_delete: Silinecek Mii bulunamadı.
+    no_mii_export: Aktarılıcak Mii bulunamadı
+  state:
+    loading: Yükleniyor...
+  time:
+    days:
+      one: 1 gün
+      other: "%{count} gün"
+    hours:
+      one: 1 saat
+      other: "%{count} saat"
+    minutes:
+      one: 1 dakika
+      other: "%{count} dakika"
+    seconds:
+      one: 1 saniye
+      other: "%{count} saniye"
+  value:
+    language:
+      arabic: Arapça
+      chinese: Çince
+      czech: Çekçe
+      dutch: Hollandaca
+      english: İngilizce
+      finnish: Fince
+      france: Fransızca
+      german: Almanca
+      italian: İtalyanca
+      japanese: Japonca
+      korean: Korece
+      norwegian: Norveççe
+      portuguese: Portekizce
+      russian: Rusça
+      spanish: İspanyolca
+      turkish: Türkçe

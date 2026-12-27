@@ -1,0 +1,19 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:converters="clr-namespace:WheelWizard.Views.Converters">
+    <FontFamily x:Key="DefaultFont">avares://Wizard.UI/Resources/Fonts/Roboto-Regular.ttf#Roboto, avares://Wizard.UI/Resources/Fonts/ctmkf.ttf#CTMKF</FontFamily>
+
+    <!-- hosts can override these to follow their animation setting -->
+    <x:TimeSpan x:Key="ControlAnimationDuration">0:0:0.12</x:TimeSpan>
+    <x:TimeSpan x:Key="SegmentAnimationDuration">0:0:0.24</x:TimeSpan>
+    <x:Boolean x:Key="ControlAnimationsEnabled">True</x:Boolean>
+
+    <converters:IsEqualToConverter x:Key="IsEqualTo" />
+
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceInclude Source="avares://Wizard.UI/Styles/Resources/Constants.axaml" />
+        <ResourceInclude Source="avares://Wizard.UI/Styles/Resources/Icons.axaml" />
+        <ResourceInclude Source="avares://Wizard.UI/Styles/Resources/MultiIcons.axaml" />
+        <ResourceInclude Source="avares://Wizard.UI/Styles/Resources/WindowDecorations.axaml" />
+    </ResourceDictionary.MergedDictionaries>
+</ResourceDictionary>

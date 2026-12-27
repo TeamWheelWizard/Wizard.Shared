@@ -1,0 +1,157 @@
+---
+fi:
+  action:
+    apply: Käytä
+    back: Takaisin
+    browse: Selaa
+    cancel: Peruuta
+    change: Muuta
+    delete: Poista
+    duplicate: Monista
+    edit: Muokkaa
+    export: Vie
+    favorite: Suosikki
+    import: Tuo
+    install: Asenna
+    'no': Ei
+    ok: Ok
+    open: Avoin
+    open_folder: Avaa kansio
+    play: Pelaa
+    randomize: Satunnaista
+    save: Tallenna
+    unfavorite: Poista suosikeista
+    update: Päivitä
+    'yes': Kyllä
+  attribute:
+    mii:
+      beard_type: Partatyyli
+      creator_name: Tekijän nimi
+      default_name: Uusi Mii
+      eyebrow_type: Kulmakarvojen tyyli
+      facial_feature: Kasvojen ominaisuus
+      fav_color: Lempiväri
+      gender: Sukupuoli
+      gender_female: Nainen
+      gender_male: Mies
+      glasses_color: Silmälasien väri
+      glasses_type: Silmälasien tyyli
+      hair_color: Hiusväri
+      hair_type: Hiustyyli
+      head_shape: Pään muoto
+      height: Pituus
+      horizontal_position: Vaakasuuntainen sijainti
+      irish_color: Silmien väri
+      mirror_hair: Peilaa hiukset
+      mouth_type: Huulien tyyli
+      mustache_size: Viiksien koko
+      mustache_type: Viiksityyli
+      mustache_vertical_position: Viiksien pystysuuntainen sijainti
+      name: Miin nimi
+      nose_type: Nenän tyyli
+      rotation: Kierto (vasen/oikea)
+      size: Koko
+      skin_color: Ihonväri
+      space_between: Välitys
+      vertical_position: Pystysuuntainen sijainti
+      width: Leveys
+    mii_section:
+      eyebrows: Kulmakarvat
+      eyes: Silmät
+      face: Kasvot
+      facial_hair: Naamakarvoitus
+      general: Yleiset
+      glasses: Silmälasit
+      hair: Hiukset
+      lips: Huulet
+      mole: Luomi
+      nose: Nenä
+  empty_content:
+    no_miis: Mii-tietojen lukeminen järjestelmältäsi epäonnistui. Varmista, että olet
+      käynnistänyt pelin ainakin kerran.
+    no_miis_title: Ei Mii-hahmoja vielä.
+  helper_note:
+    creator_name_less11: Tekijän nimen täytyy olla alle 11 merkkiä pitkä.
+    name_must_between: Nimien täytyy olla 3–10 merkkiä pitkä.
+  helper_text:
+    optional: Valinnainen
+  message_error:
+    failed_create_mii_db:
+      title: Mii-tietokannan luominen epäonnistui
+  message_warning:
+    cannot_delete_fav_mii:
+      extra: Yksi tai useampi valituista Miistä on merkitty suosikiksi. Vahinkopoistojen
+        välttämiseksi Miit voi poistaa vain, jos ne eivät ole suosikkeja.
+      title: Suosikki-Miitä ei voi poistaa
+  page_title:
+    my_miis: Omat Miit
+  placeholder:
+    enter_mii_name: Anna Miin nimi...
+  popup_title:
+    mii_editor: Mii-editori
+    mii_selector: Miin valinta
+  question:
+    sure_delete:
+      extra: Poistaminen on pysyvää eikä sitä voi perua.
+      title: Haluatko varmasti poistaa '%{name}'?
+      title_miis: Haluatko varmasti poistaa %{amount} Miitä?
+  snackbar_error:
+    mii_failure_create: Miin '%{error}' luominen epäonnistui
+    mii_failure_deserialize: Miin '%{error}' deserialisointi epäonnistui
+    mii_failure_duplicate: Miin '%{error}' kopioiminen epäonnistui
+    mii_failure_get: Miin '%{error}' noutaminen epäonnistui
+    mii_failure_save: Miin '%{error}' tallentaminen epäonnistui
+    mii_failure_serialize: Miin '%{error}' serialistointi epäonnistui
+    mii_failure_update: Miin '%{error}' päivittäminen epäonnistui
+  snackbar_success:
+    created_duplicate: "%{name}' kopioitu"
+    created_duplicates_miis: "%{amount}' kopioitua Miitä luotu"
+    deleted: "%{name}' poistettu"
+    deleted_miis: "%{amount} Miitä poistettu"
+    mii_added: Mii on lisätty omiin Miihin
+    saved_mii: Mii '%{name}' tallennettiin tiedostoon '%{fileName}'
+  snackbar_warning:
+    cant_save_mii: Miitä ei voi tallentaa
+    no_mii_delete: Poistettavia Miitä ei ole
+    no_mii_export: Vietäviä Miitä ei ole
+  state:
+    loading: Ladataan...
+  time:
+    days:
+      one: 1 pv
+      other: "%{count} pv"
+    hours:
+      one: 1 t
+      other: "%{count} t"
+    last_24_hours: Viimeiset 24 tuntia
+    last_30_days: Viimeiset 30 päivää
+    last_60_days: Viimeiset 60 päivää
+    last_7_days: Viimeiset 7 päivää
+    lifetime: Koko ajalta
+    lifetime_history: Koko ajan historia
+    minutes:
+      one: 1 min
+      other: "%{count} min"
+    past_n_days_with_range: Viimeiset %{days} päivää (%{fromDate}–%{toDate})
+    seconds:
+      one: 1 s
+      other: "%{count} s"
+  value:
+    language:
+      arabic: Arabia
+      chinese: Kiina
+      czech: Tšekki
+      dutch: Hollanti
+      english: Englanti
+      finnish: Suomi
+      france: Ranska
+      german: Saksa
+      italian: Italia
+      japanese: Japani
+      korean: Korea
+      norwegian: Norja
+      polish: Puola
+      portuguese: Portugali
+      russian: Venäjä
+      spanish: Espanja
+      turkish: Turkki
