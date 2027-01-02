@@ -65,9 +65,6 @@ public sealed class RoomInstallation(string installRoot, string executable, stri
     private static void InspectOutputs(string folder, RoomBuild build, Action<FileInfo> include, byte[]? buffer,
         CancellationToken ct)
     {
-        if (build.UnprovenKinds.Length != 0)
-            throw new InvalidDataException("This build contains unproven code and cannot join or host netplay rooms.");
-
         // snapshot both times, hash each output once even when it also appears in programs
         foreach (var (name, expected) in build.Files)
         {

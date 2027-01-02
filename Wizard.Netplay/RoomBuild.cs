@@ -7,7 +7,7 @@ internal sealed record RoomProgram(string Executable, string ExeSha256);
 
 internal sealed record RoomBuild(int Schema, string SdkBuildId, string Netplay, string GameId, byte Disc,
     byte Revision, string Dol, string Modules, string? Project, RoomMod? Mod, string Executable,
-    string ExeSha256, string Identity, string[] UnprovenKinds, RoomProgram[] Programs, Dictionary<string, string> Files)
+    string ExeSha256, string Identity, RoomProgram[] Programs, Dictionary<string, string> Files)
 {
     private static readonly JsonSerializerOptions Json = new()
     {
