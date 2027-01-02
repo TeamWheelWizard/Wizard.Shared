@@ -22,6 +22,14 @@ internal sealed record RoomBuild(int Schema, string SdkBuildId, string Netplay, 
 
     internal static bool Digest(string? value) => value is { Length: 64 } && value.All(char.IsAsciiHexDigit);
 
+    // cloud files can be reparse points without redirecting. LinkTarget hides errors reading a link.
+    internal static bool IsLink(string path, FileAttributes? attributes = null)
+    {
+        path = Path.TrimEndingDirectorySeparator(path);
+        return (attributes ?? File.GetAttributes(path)).HasFlag(FileAttributes.ReparsePoint) &&
+            (!OperatingSystem.IsWindows() || Directory.ResolveLinkTarget(path, returnFinalTarget: false) != null);
+    }
+
     internal static bool RelativePath(string name) =>
         !name.Any(c => char.IsControl(c) || c is '\\' or ':' or '<' or '>' or '"' or '|' or '?' or '*') &&
         name.Split('/').All(part => part.Length > 0 && !part.EndsWith('.') && !part.EndsWith(' '));
@@ -29,7 +37,7 @@ internal sealed record RoomBuild(int Schema, string SdkBuildId, string Netplay, 
     private static RoomBuild ReadFile(string path)
     {
         var file = new FileInfo(path);
-        if (!file.Exists || file.LinkTarget != null || file.Length > 4 * 1024 * 1024) throw Invalid();
+        if (!file.Exists || IsLink(path, file.Attributes) || file.Length > 4 * 1024 * 1024) throw Invalid();
         using var stream = file.OpenRead();
         try { return JsonSerializer.Deserialize<RoomBuild>(stream, Json) ?? throw Invalid(); }
         catch (JsonException) { throw Invalid(); }

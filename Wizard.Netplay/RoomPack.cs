@@ -25,11 +25,10 @@ internal sealed record RoomPack(string Identity, byte[] Manifest)
                 throw RoomBuild.Invalid();
 
             var root = (string?)pack["root"];
-            if (string.IsNullOrWhiteSpace(root) || !Path.IsPathFullyQualified(root) ||
-                File.GetAttributes(root).HasFlag(FileAttributes.ReparsePoint)) throw RoomBuild.Invalid();
+            if (string.IsNullOrWhiteSpace(root) || !Path.IsPathFullyQualified(root) || RoomBuild.IsLink(root))
+                throw RoomBuild.Invalid();
 
-            if (snapshot != null && files.Any(file => (bool?)file?["code"] == true) &&
-                File.GetAttributes(snapshot).HasFlag(FileAttributes.ReparsePoint))
+            if (snapshot != null && files.Any(file => (bool?)file?["code"] == true) && RoomBuild.IsLink(snapshot))
                 throw RoomBuild.Invalid();
             var buffer = new byte[BlockSize];
             var seen = new HashSet<string>(OperatingSystem.IsWindows() ? StringComparer.OrdinalIgnoreCase : StringComparer.Ordinal);
@@ -67,7 +66,7 @@ internal sealed record RoomPack(string Identity, byte[] Manifest)
         {
             if (part.Length == 0 || part.EndsWith('.') || part.EndsWith(' ')) throw RoomBuild.Invalid();
             path = Path.Combine(path, part);
-            if (File.GetAttributes(path).HasFlag(FileAttributes.ReparsePoint)) throw RoomBuild.Invalid();
+            if (RoomBuild.IsLink(path)) throw RoomBuild.Invalid();
         }
         return new FileInfo(path);
     }

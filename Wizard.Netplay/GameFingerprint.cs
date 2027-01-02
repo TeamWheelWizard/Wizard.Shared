@@ -365,7 +365,7 @@ public sealed class RoomInstallation(string installRoot, string executable, stri
 
     private static void RejectLink(string path, FileAttributes? attributes = null)
     {
-        if ((attributes ?? File.GetAttributes(path)).HasFlag(FileAttributes.ReparsePoint))
+        if (RoomBuild.IsLink(path, attributes))
             throw new InvalidDataException("Netplay cannot follow symbolic links in game files or folders.");
     }
 }
