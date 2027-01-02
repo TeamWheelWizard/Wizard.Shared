@@ -40,19 +40,14 @@ public sealed class RoomInstallation(string installRoot, string executable, stri
     {
         ct.ThrowIfCancellationRequested();
         var buffer = new byte[128 * 1024];
-        var inputs = Inspect(installRoot, executable, discRoot, ct);
-        var build = RoomBuild.Read(executable);
-        if (build.UnprovenKinds.Length != 0)
-            throw new InvalidDataException("This build contains unproven code and cannot join or host netplay rooms.");
-        var digest = HashFile(executable, buffer, ct, "WIICOMPILED_NETPLAY_V1"u8);
-        if (!Convert.ToHexString(digest).Equals(build.ExeSha256, StringComparison.OrdinalIgnoreCase))
-            throw RoomBuild.Invalid();
+        var inputs = Inspect(installRoot, executable, discRoot, buffer, null, ct);
+        var build = inputs.Build;
         var mod = build.CheckMod(executable, buffer, UseSnapshot, ct);
         var previous = Volatile.Read(ref _assets);
         var cached = previous?.Snapshot == inputs.DiscSnapshot ? previous.Hash : null;
         var (key, content, assets) = CheckContent(discRoot, build, inputs, cached, buffer, progress, ct);
         ct.ThrowIfCancellationRequested();
-        if (Inspect(installRoot, executable, discRoot, ct).Snapshot != inputs.Snapshot)
+        if (Inspect(installRoot, executable, discRoot, buffer, build, ct).Snapshot != inputs.Snapshot)
             throw new InvalidOperationException("The game files changed while checking them. Try starting netplay again.");
         ct.ThrowIfCancellationRequested();
         if (cached == null) Volatile.Write(ref _assets, new CachedAssets(inputs.DiscSnapshot, assets));
@@ -64,26 +59,63 @@ public sealed class RoomInstallation(string installRoot, string executable, stri
     private sealed record SystemFiles(string Boot, string Dol, string? Header, string? Region,
         string? Bi2, string? Apploader, string? Tmd, string? Ticket);
 
-    private sealed record Inputs(string Snapshot, string DiscSnapshot, SystemFiles System, string? Image,
+    private sealed record Inputs(RoomBuild Build, string Snapshot, string DiscSnapshot, SystemFiles System, string? Image,
         SortedDictionary<string, FileInfo> Files);
 
-    private Inputs Inspect(string root, string binary, string disc, CancellationToken ct)
+    private static void InspectOutputs(string folder, RoomBuild build, Action<FileInfo> include, byte[]? buffer,
+        CancellationToken ct)
+    {
+        if (build.UnprovenKinds.Length != 0)
+            throw new InvalidDataException("This build contains unproven code and cannot join or host netplay rooms.");
+
+        // snapshot both times, hash each output once even when it also appears in programs
+        foreach (var (name, expected) in build.Files)
+        {
+            ct.ThrowIfCancellationRequested();
+            try
+            {
+                var path = ResolveOutput(folder, name, ct);
+                var file = new FileInfo(path);
+                if (!file.Exists)
+                    throw new InvalidDataException($"Build file '{name}' is missing. Rebuild the game before starting netplay.");
+                include(file);
+                if (buffer == null) continue;
+                var digest = HashFile(path, buffer, ct, name == build.Executable ? "WIICOMPILED_NETPLAY_V1"u8 : default);
+                if (!expected.Equals(Convert.ToHexString(digest), StringComparison.OrdinalIgnoreCase))
+                    throw new InvalidDataException($"Build file '{name}' changed. Rebuild the game before starting netplay.");
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException)
+            {
+                throw new InvalidDataException($"Build file '{name}' is missing or unreadable. Rebuild the game before starting netplay.", ex);
+            }
+        }
+    }
+
+    private static string ResolveOutput(string folder, string name, CancellationToken ct)
+    {
+        var parts = name.Split('/');
+        for (int i = 0; i < parts.Length - 1; i++)
+        {
+            ct.ThrowIfCancellationRequested();
+            folder = Path.Combine(folder, parts[i]);
+            RejectLink(folder);
+        }
+        return Path.Combine(folder, parts[^1]);
+    }
+
+    private Inputs Inspect(string root, string binary, string disc, byte[] buffer, RoomBuild? verified, CancellationToken ct)
     {
         var relative = Path.GetRelativePath(root, binary).Replace(Path.DirectorySeparatorChar, '/');
-        if (Path.IsPathRooted(relative) || relative.Contains('\\') || relative.Contains(':') || relative.Any(char.IsControl) ||
-            relative.Split('/').Any(part => part.Length == 0 || part.EndsWith('.') || part.EndsWith(' ')))
+        if (!RoomBuild.RelativePath(relative))
             throw new InvalidDataException("The executable is outside the managed game installation.");
         RejectLink(root);
-        foreach (var part in relative.Split('/'))
-        {
-            root = Path.Combine(root, part);
-            RejectLink(root);
-        }
 
         using var snapshot = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
-        Include(new FileInfo(binary));
+        binary = ResolveOutput(root, relative, ct);
         var folder = Path.GetDirectoryName(binary)!;
         if (!Optional(Path.Combine(folder, "build.json"))) throw RoomBuild.Invalid();
+        var build = verified ?? RoomBuild.Read(binary, ct);
+        InspectOutputs(folder, build, Include, verified == null ? buffer : null, ct);
         var inputs = Path.Combine(folder, "inputs");
         if (Directory.Exists(inputs))
         {
@@ -138,7 +170,7 @@ public sealed class RoomInstallation(string installRoot, string executable, stri
             Include(file);
         }
         var discSnapshot = Convert.ToHexString(snapshot.GetHashAndReset());
-        return new Inputs(startupSnapshot + discSnapshot, discSnapshot, system, image, entries);
+        return new Inputs(build, startupSnapshot + discSnapshot, discSnapshot, system, image, entries);
 
         string? Metadata(string name)
         {
